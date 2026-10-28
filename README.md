@@ -11,7 +11,7 @@ cp docker/console.env.example docker/console.env   # set DATA_ROOT + NEO4J_PASSW
 ./docker/up.sh                                      # then open http://localhost:9000/console/
 ```
 
-`up.sh` connects to an existing Neo4j/MORK on the configured port, or starts a bundled one if none is found. Build output lands under `DATA_ROOT` and build history persists across rebuilds. Options — ports, remote `NEO4J_HOST`/`MORK_HOST`, memory — are documented in [`docker/console.env.example`](docker/console.env.example).
+`up.sh` connects to an existing     Neo4j/MORK on the configured port, or starts a bundled one if none is found. Build output lands under `DATA_ROOT` and build history persists across rebuilds. Options — ports, remote `NEO4J_HOST`/`MORK_HOST`, memory — are documented in [`docker/console.env.example`](docker/console.env.example).
 
 ## Prerequisites
 
